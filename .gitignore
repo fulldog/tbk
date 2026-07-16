@@ -1,0 +1,6 @@
+.env
+*.log
+logs/
+bin/
+tmp/
+configs/config.local.yaml
